@@ -1,0 +1,3 @@
+{
+ "telecalling_policy":{"regulation":"Assignment demo policy; validate current requirements before production","allowed_start_ist":"09:00","allowed_end_ist":"19:00","strict_block_after_hours":true,"exception_approver":"compliance-head@company.in"}
+}

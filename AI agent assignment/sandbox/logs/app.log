@@ -1,0 +1,4 @@
+2026-12-12 10:14:02 INFO [dashboard] GET /api/collections?range=today
+2026-12-12 10:14:02 WARN [dashboard] Query returned 142000.00 INR; settled ledger shows 124500.00 INR (delta=17500.00)
+2026-12-12 19:04:11 WARN [dialer] Blocked outbound call reason=OUTSIDE_COMPLIANCE_WINDOW
+2026-12-12 20:01:33 ERROR [whatsapp] Webhook delivery failed status=401 err=SignatureMismatchError
